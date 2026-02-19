@@ -1,0 +1,13 @@
+name: Email Verification Action
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 23f2004929@ds.study.iitm.ac.in
+        run: echo "Hello from GitHub Actions"
